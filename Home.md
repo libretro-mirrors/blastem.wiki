@@ -1,5 +1,3 @@
-# libretro blastem git mirror
-
 https://www.retrodev.com/repos/blastem
 
 ## Updating
